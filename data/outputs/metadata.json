@@ -1,14 +1,14 @@
 {
-  "data_as_of": "2026-12-03",
+  "data_as_of": "2026-12-06",
   "season": "2026-27",
-  "matches_played": 130,
-  "fixtures_remaining": 250,
+  "matches_played": 140,
+  "fixtures_remaining": 240,
   "fixtures_with_dates": 160,
   "n_sims": 10000,
   "parameter_uncertainty": true,
   "n_parameter_draws": 200,
   "seed": 42,
-  "sim_seconds": 1.14,
+  "sim_seconds": 1.62,
   "model": "dixon-coles",
   "model_config": {
     "xi": 0.003,
@@ -21,5 +21,5 @@
     "team_home_ridge": 0.0,
     "max_goals": 10
   },
-  "generated_at": "2026-12-07T20:36:31+00:00"
+  "generated_at": "2026-12-08T19:23:41+00:00"
 }
