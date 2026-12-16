@@ -8,7 +8,7 @@
   "parameter_uncertainty": true,
   "n_parameter_draws": 200,
   "seed": 42,
-  "sim_seconds": 1.61,
+  "sim_seconds": 1.58,
   "model": "dixon-coles",
   "model_config": {
     "xi": 0.003,
@@ -21,5 +21,5 @@
     "team_home_ridge": 0.0,
     "max_goals": 10
   },
-  "generated_at": "2026-12-16T02:51:50+00:00"
+  "generated_at": "2026-12-16T17:50:37+00:00"
 }
