@@ -3,12 +3,12 @@
   "season": "2026-27",
   "matches_played": 150,
   "fixtures_remaining": 230,
-  "fixtures_with_dates": 150,
+  "fixtures_with_dates": 149,
   "n_sims": 10000,
   "parameter_uncertainty": true,
   "n_parameter_draws": 200,
   "seed": 42,
-  "sim_seconds": 1.19,
+  "sim_seconds": 0.89,
   "model": "dixon-coles",
   "model_config": {
     "xi": 0.003,
@@ -21,5 +21,5 @@
     "team_home_ridge": 0.0,
     "max_goals": 10
   },
-  "generated_at": "2026-12-18T13:42:24+00:00"
+  "generated_at": "2026-12-19T13:00:02+00:00"
 }
